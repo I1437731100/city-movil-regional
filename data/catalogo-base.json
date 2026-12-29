@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "store": "PDS Mobile Store",
+  "store": "Portela Digital Solutions",
   "updated_at": "2026-12-29",
-  "source_note": "Migración conservadora del catálogo anterior PDS. Los precios y cantidades del proveedor no se publican ni se interpretan como inventario propio. Faltan por incorporar las restantes referencias de pantallas de la categoría pública Kyte.",
+  "source_note": "Se conservan todas las referencias históricas. La disponibilidad se coteja con el catálogo público de Kyte; sus cantidades no se interpretan como inventario PDS. PDS no declara almacén físico: disponible significa disponible para gestionar bajo pedido según confirmación de proveedor.",
   "products": [
     {
       "id": "PDS-001",
@@ -12,7 +12,11 @@
       "name": "Samsung A02s / A03s / A04e",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-002",
@@ -22,7 +26,11 @@
       "name": "Samsung A05",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-003",
@@ -32,7 +40,11 @@
       "name": "Samsung A06",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-004",
@@ -42,7 +54,11 @@
       "name": "Samsung A15",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-005",
@@ -52,7 +68,11 @@
       "name": "Xiaomi Redmi 9A",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-006",
@@ -62,7 +82,11 @@
       "name": "5030",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-007",
@@ -72,7 +96,11 @@
       "name": "5033",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-008",
@@ -82,7 +110,11 @@
       "name": "5049",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-009",
@@ -92,7 +124,11 @@
       "name": "5058",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-010",
@@ -102,7 +138,11 @@
       "name": "Samsung A01 Core",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-011",
@@ -112,7 +152,11 @@
       "name": "Samsung A01f",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-012",
@@ -122,7 +166,11 @@
       "name": "Samsung A03 Core",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-013",
@@ -132,7 +180,11 @@
       "name": "Samsung A04",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-014",
@@ -142,7 +194,11 @@
       "name": "Samsung A05s / M14",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-015",
@@ -152,7 +208,11 @@
       "name": "Samsung A06 5G",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-016",
@@ -162,7 +222,11 @@
       "name": "Samsung A07",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-017",
@@ -172,7 +236,11 @@
       "name": "Samsung A10",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-018",
@@ -182,7 +250,11 @@
       "name": "Samsung A10s",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-019",
@@ -192,7 +264,11 @@
       "name": "Samsung A11",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-020",
@@ -202,7 +278,11 @@
       "name": "Samsung A12 / A32 5G",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-021",
@@ -212,7 +292,11 @@
       "name": "Samsung A13 4G",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-022",
@@ -222,7 +306,11 @@
       "name": "Samsung A13 5G / A04s",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-023",
@@ -232,7 +320,11 @@
       "name": "Samsung A14 4G",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-024",
@@ -242,7 +334,11 @@
       "name": "Samsung A16",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-025",
@@ -252,7 +348,11 @@
       "name": "Batería A10",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-026",
@@ -262,7 +362,11 @@
       "name": "Batería iPhone 6",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-027",
@@ -272,7 +376,11 @@
       "name": "Batería iPhone 6S Plus",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-028",
@@ -282,7 +390,11 @@
       "name": "Batería J4 Plus / J6 Plus / J4 Core / J7 Prime",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-029",
@@ -292,7 +404,11 @@
       "name": "Batería P8 Lite",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-030",
@@ -302,7 +418,11 @@
       "name": "Batería iPhone XS",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-031",
@@ -312,7 +432,11 @@
       "name": "Batería BN46",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "unavailable",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "Kyte muestra el artículo como no disponible; conservar referencia y no ofrecer como disponible."
     },
     {
       "id": "PDS-032",
@@ -322,7 +446,11 @@
       "name": "Cable Tipo C",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-033",
@@ -332,7 +460,11 @@
       "name": "Cargador Tipo C",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-034",
@@ -342,7 +474,11 @@
       "name": "Cargador V8",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-035",
@@ -352,7 +488,11 @@
       "name": "Mica HD Hidrogel",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "available",
+      "availability_source": "Kyte · catálogo público City Móvil",
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "El catálogo Kyte muestra el artículo como disponible; PDS lo ofrece bajo pedido, sin atribuirse cantidad física."
     },
     {
       "id": "PDS-036",
@@ -362,7 +502,11 @@
       "name": "Pegamento T700 grande 110 ml",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-037",
@@ -372,7 +516,11 @@
       "name": "Pegamento transparente grande 110 ml",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-038",
@@ -382,7 +530,11 @@
       "name": "Montaje de pantalla",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-039",
@@ -392,7 +544,11 @@
       "name": "Placa de carga A04",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-040",
@@ -402,7 +558,11 @@
       "name": "Placa de carga A04S",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-041",
@@ -412,7 +572,11 @@
       "name": "Placa de carga A10",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-042",
@@ -422,7 +586,11 @@
       "name": "Placa de carga A10S / M15 / M16",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-043",
@@ -432,7 +600,11 @@
       "name": "Placa de carga Note 7",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-044",
@@ -442,7 +614,11 @@
       "name": "Placa de carga Redmi Note 10 4G",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-045",
@@ -452,7 +628,11 @@
       "name": "Placa de carga Redmi Note 8",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-046",
@@ -462,7 +642,11 @@
       "name": "Placa de carga A20",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-047",
@@ -472,7 +656,11 @@
       "name": "Reloj HK 9 Pro Plus",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-048",
@@ -482,7 +670,11 @@
       "name": "Reloj HK9 Ultra",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-049",
@@ -492,7 +684,11 @@
       "name": "Reloj KWI Max",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     },
     {
       "id": "PDS-050",
@@ -502,7 +698,11 @@
       "name": "Reloj Whast 4 Pro",
       "status": "cotizar",
       "source": "catalogo_anterior_pds",
-      "preserve": true
+      "preserve": true,
+      "availability_status": "pending",
+      "availability_source": null,
+      "availability_checked_at": "2026-12-29",
+      "availability_note": "No localizado en la vista pública consultada de Kyte; conservar y confirmar por otra vía."
     }
   ]
 }

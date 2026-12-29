@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "store": "PDS Mobile Store",
+  "updated_at": "2026-12-29",
+  "source_note": "Migración conservadora del catálogo anterior PDS. Los precios y cantidades del proveedor no se publican ni se interpretan como inventario propio. Faltan por incorporar las restantes referencias de pantallas de la categoría pública Kyte.",
+  "products": [
+    {
+      "id": "PDS-001",
+      "legacy_id": 0,
+      "legacy_slug": "a02s-a03s-a04e",
+      "category": "Pantallas",
+      "name": "Samsung A02s / A03s / A04e",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-002",
+      "legacy_id": 1,
+      "legacy_slug": "a05",
+      "category": "Pantallas",
+      "name": "Samsung A05",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-003",
+      "legacy_id": 2,
+      "legacy_slug": "a06",
+      "category": "Pantallas",
+      "name": "Samsung A06",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-004",
+      "legacy_id": 3,
+      "legacy_slug": "a15",
+      "category": "Pantallas",
+      "name": "Samsung A15",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-005",
+      "legacy_id": 4,
+      "legacy_slug": "redmi-9a",
+      "category": "Pantallas",
+      "name": "Xiaomi Redmi 9A",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-006",
+      "legacy_id": 5,
+      "legacy_slug": "5030",
+      "category": "Pantallas",
+      "name": "5030",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-007",
+      "legacy_id": 6,
+      "legacy_slug": "5033",
+      "category": "Pantallas",
+      "name": "5033",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-008",
+      "legacy_id": 7,
+      "legacy_slug": "5049",
+      "category": "Pantallas",
+      "name": "5049",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-009",
+      "legacy_id": 8,
+      "legacy_slug": "5058",
+      "category": "Pantallas",
+      "name": "5058",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-010",
+      "legacy_id": 9,
+      "legacy_slug": "a01core",
+      "category": "Pantallas",
+      "name": "Samsung A01 Core",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-011",
+      "legacy_id": 10,
+      "legacy_slug": "a01f",
+      "category": "Pantallas",
+      "name": "Samsung A01f",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-012",
+      "legacy_id": 11,
+      "legacy_slug": "a03core",
+      "category": "Pantallas",
+      "name": "Samsung A03 Core",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-013",
+      "legacy_id": 12,
+      "legacy_slug": "a04",
+      "category": "Pantallas",
+      "name": "Samsung A04",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-014",
+      "legacy_id": 13,
+      "legacy_slug": "a05s-m14",
+      "category": "Pantallas",
+      "name": "Samsung A05s / M14",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-015",
+      "legacy_id": 14,
+      "legacy_slug": "a06-5g",
+      "category": "Pantallas",
+      "name": "Samsung A06 5G",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-016",
+      "legacy_id": 15,
+      "legacy_slug": "a07",
+      "category": "Pantallas",
+      "name": "Samsung A07",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-017",
+      "legacy_id": 16,
+      "legacy_slug": "a10",
+      "category": "Pantallas",
+      "name": "Samsung A10",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-018",
+      "legacy_id": 17,
+      "legacy_slug": "a10s",
+      "category": "Pantallas",
+      "name": "Samsung A10s",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-019",
+      "legacy_id": 18,
+      "legacy_slug": "a11",
+      "category": "Pantallas",
+      "name": "Samsung A11",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-020",
+      "legacy_id": 19,
+      "legacy_slug": "a12-a32-5g",
+      "category": "Pantallas",
+      "name": "Samsung A12 / A32 5G",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-021",
+      "legacy_id": 20,
+      "legacy_slug": "a13-4g",
+      "category": "Pantallas",
+      "name": "Samsung A13 4G",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-022",
+      "legacy_id": 21,
+      "legacy_slug": "a13-5g-a04s",
+      "category": "Pantallas",
+      "name": "Samsung A13 5G / A04s",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-023",
+      "legacy_id": 22,
+      "legacy_slug": "a14-4g",
+      "category": "Pantallas",
+      "name": "Samsung A14 4G",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-024",
+      "legacy_id": 23,
+      "legacy_slug": "a16",
+      "category": "Pantallas",
+      "name": "Samsung A16",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-025",
+      "legacy_id": 24,
+      "legacy_slug": "bateria-a10",
+      "category": "Baterías",
+      "name": "Batería A10",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-026",
+      "legacy_id": 25,
+      "legacy_slug": "bateria-iphone-6",
+      "category": "Baterías",
+      "name": "Batería iPhone 6",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-027",
+      "legacy_id": 26,
+      "legacy_slug": "bateria-iphone-6splus",
+      "category": "Baterías",
+      "name": "Batería iPhone 6S Plus",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-028",
+      "legacy_id": 27,
+      "legacy_slug": "bateria-j4-plus-j6plus-j4core-j7prime",
+      "category": "Baterías",
+      "name": "Batería J4 Plus / J6 Plus / J4 Core / J7 Prime",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-029",
+      "legacy_id": 28,
+      "legacy_slug": "bateria-p-8-lite",
+      "category": "Baterías",
+      "name": "Batería P8 Lite",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-030",
+      "legacy_id": 29,
+      "legacy_slug": "batria-iphoen-xs",
+      "category": "Baterías",
+      "name": "Batería iPhone XS",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-031",
+      "legacy_id": 30,
+      "legacy_slug": "bn46",
+      "category": "Baterías",
+      "name": "Batería BN46",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-032",
+      "legacy_id": 31,
+      "legacy_slug": "cable-tipo-c",
+      "category": "Cables",
+      "name": "Cable Tipo C",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-033",
+      "legacy_id": 32,
+      "legacy_slug": "cargador-tipo-c",
+      "category": "Cargadores",
+      "name": "Cargador Tipo C",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-034",
+      "legacy_id": 33,
+      "legacy_slug": "cargador-v8",
+      "category": "Cargadores",
+      "name": "Cargador V8",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-035",
+      "legacy_id": 34,
+      "legacy_slug": "micas-hd-hidrogel",
+      "category": "Micas",
+      "name": "Mica HD Hidrogel",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-036",
+      "legacy_id": 35,
+      "legacy_slug": "pegamento-t700-grande-110ml",
+      "category": "Pegamentos",
+      "name": "Pegamento T700 grande 110 ml",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-037",
+      "legacy_id": 36,
+      "legacy_slug": "pegamento-transparente-grande-110ml",
+      "category": "Pegamentos",
+      "name": "Pegamento transparente grande 110 ml",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-038",
+      "legacy_id": 37,
+      "legacy_slug": "montaje-de-pantalla",
+      "category": "Montaje",
+      "name": "Montaje de pantalla",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-039",
+      "legacy_id": 38,
+      "legacy_slug": "placa-de-carga-a04",
+      "category": "Placas de carga",
+      "name": "Placa de carga A04",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-040",
+      "legacy_id": 39,
+      "legacy_slug": "placa-de-carga-a04s",
+      "category": "Placas de carga",
+      "name": "Placa de carga A04S",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-041",
+      "legacy_id": 40,
+      "legacy_slug": "placa-de-carga-a10",
+      "category": "Placas de carga",
+      "name": "Placa de carga A10",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-042",
+      "legacy_id": 41,
+      "legacy_slug": "placa-de-carga-a10s-m15-m16",
+      "category": "Placas de carga",
+      "name": "Placa de carga A10S / M15 / M16",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-043",
+      "legacy_id": 42,
+      "legacy_slug": "placa-de-carga-note7",
+      "category": "Placas de carga",
+      "name": "Placa de carga Note 7",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-044",
+      "legacy_id": 43,
+      "legacy_slug": "placa-de-carga-redmi-note-10-4g",
+      "category": "Placas de carga",
+      "name": "Placa de carga Redmi Note 10 4G",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-045",
+      "legacy_id": 44,
+      "legacy_slug": "placa-de-carga-redmi-note-8",
+      "category": "Placas de carga",
+      "name": "Placa de carga Redmi Note 8",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-046",
+      "legacy_id": 45,
+      "legacy_slug": "placa-decarga-a20",
+      "category": "Placas de carga",
+      "name": "Placa de carga A20",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-047",
+      "legacy_id": 46,
+      "legacy_slug": "reloj-hk-9-pro-plus",
+      "category": "Relojes",
+      "name": "Reloj HK 9 Pro Plus",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-048",
+      "legacy_id": 47,
+      "legacy_slug": "reloj-hk9-ultra",
+      "category": "Relojes",
+      "name": "Reloj HK9 Ultra",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-049",
+      "legacy_id": 48,
+      "legacy_slug": "reloj-kwi-max",
+      "category": "Relojes",
+      "name": "Reloj KWI Max",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    },
+    {
+      "id": "PDS-050",
+      "legacy_id": 49,
+      "legacy_slug": "reloj-whast-4-pro",
+      "category": "Relojes",
+      "name": "Reloj Whast 4 Pro",
+      "status": "cotizar",
+      "source": "catalogo_anterior_pds",
+      "preserve": true
+    }
+  ]
+}
